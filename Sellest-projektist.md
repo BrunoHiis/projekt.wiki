@@ -7,9 +7,11 @@ Veebileht sisaldab süsteemi, mis hoiab Cooki’des külastaja ostukorvi seisu.
 Veebilehe ülesehitus on järgnev: Avaleht, tooted ja ostukorv.
 
 Kes on tiimiliikmed?
-Bruno, Raido ja Kaarel
+
+Bruno Hiis, Raido Aunpuu ja Kaarel Tamuri
 
 Milline on tiimisisene tööjaotus?
+
 Raido: Ostukorvi leht
 Kaarel: Toodete leht
 Bruno: Üldine stiil ja avaleht
