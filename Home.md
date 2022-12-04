@@ -13,6 +13,8 @@ Bruno Hiis, Raido Aunpuu ja Kaarel Tamuri
 Milline on tiimisisene tööjaotus?
 
 Raido: Ostukorvi leht
+
 Kaarel: Toodete leht
+
 Bruno: Üldine stiil ja avaleht
 
